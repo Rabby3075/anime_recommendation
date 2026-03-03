@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+.env.* 
+.env
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models
+data/
+datasets/
+models/
+checkpoints/
+logs/
+*.log
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Node / frontend (if present)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+chroma_db/
+
+#preprocessed data
+data/processed_anime.csv
